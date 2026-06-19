@@ -1,0 +1,45 @@
+body{
+    background-color: blueviolet;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1{
+    color: white;
+    text-align: center;
+}
+.piano{
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content:center;
+}
+.key{
+    /* border: 2px solid blue; */
+    height: 300px;
+    width: 80px;
+    text-align:center;
+    padding: 10px;
+    margin: 5px;
+    background-color: white;
+    box-shadow: 2px 2px 5px rgba(29, 21, 21, 0.8);
+    cursor: pointer;
+    transition: background-color 0.35;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0;
+    padding-bottom: 15px;
+}
+.key:active{
+    background-color: #ddd;
+}
+
+.black{
+    background-color: black;
+    height:150px;
+    width: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 0;
+}
